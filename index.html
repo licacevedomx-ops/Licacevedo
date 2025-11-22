@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GARAC JURÍDICO | Yahir García Acevedo</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Configuraciones personalizadas de Tailwind */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e3a8a', /* Un azul institucional y fuerte */
+                        'secondary-gold': '#ca8a04', /* Un toque de dorado para seriedad */
+                        'bg-light': '#f9fafb',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+        /* Estilos CSS personalizados para efectos visuales */
+        .shadow-custom {
+            box-shadow: 0 10px 15px -3px rgba(30, 58, 138, 0.1), 0 4px 6px -2px rgba(30, 58, 138, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-bg-light text-gray-800">
+
+    <!-- 1. Navegación (Header) -->
+    <header class="bg-primary-blue shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Nombre del Despacho -->
+            <div class="text-white text-2xl font-bold tracking-tight">
+                GARAC JURÍDICO <span class="text-secondary-gold text-lg font-normal block sm:inline">Abogado Yahir García</span>
+            </div>
+            <!-- Botón de Contacto Rápido para Móviles -->
+            <a href="#contacto" class="lg:hidden bg-secondary-gold text-white px-4 py-2 rounded-lg font-semibold hover:bg-yellow-700 transition duration-300 shadow-md">
+                Contacto
+            </a>
+            <!-- Menú de Navegación (Oculto en Móviles, visible en grandes) -->
+            <nav class="hidden lg:flex space-x-8 text-white">
+                <a href="#servicios" class="hover:text-secondary-gold transition duration-200">Servicios</a>
+                <a href="#trayectoria" class="hover:text-secondary-gold transition duration-200">Trayectoria</a>
+                <a href="#contacto" class="bg-secondary-gold text-white px-5 py-2 rounded-lg font-semibold hover:bg-yellow-700 transition duration-300 shadow-md">
+                    Consulta Ahora
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Sección Hero y Servicios Principales -->
+    <main class="py-12 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-center lg:gap-12">
+                <!-- Contenido Principal -->
+                <div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <span class="text-primary-blue font-semibold uppercase tracking-wider text-sm">Despacho GARAC JURÍDICO</span>
+                    <h1 class="mt-2 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
+                        Asesoría Legal <span class="text-primary-blue">Especializada</span> en 4 Áreas Clave.
+                    </h1>
+                    <p class="mt-6 text-lg text-gray-600">
+                        El Lic. Yahir García Acevedo ofrece defensa y consultoría con un enfoque en Derecho Civil, Familiar, Penal y Laboral. Soluciones efectivas y compromiso total con tu tranquilidad.
+                    </p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                        <a href="#contacto" class="px-8 py-3 bg-primary-blue text-white font-bold rounded-xl shadow-lg hover:bg-blue-800 transition duration-300 text-center">
+                            Solicitar una Consulta
+                        </a>
+                        <a href="#servicios" class="px-8 py-3 border border-gray-300 text-gray-700 font-bold rounded-xl hover:bg-gray-100 transition duration-300 text-center">
+                            Ver Áreas de Práctica
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjetas de Servicios Destacados -->
+                <div id="servicios" class="lg:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-6 p-4 rounded-xl bg-white shadow-custom border border-gray-100">
+                    <!-- Tarjeta 1: Derecho Civil -->
+                    <div class="p-6 bg-bg-light rounded-xl shadow-md border-t-4 border-primary-blue transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-3xl text-primary-blue mb-3">🏛️</div>
+                        <h3 class="text-xl font-bold text-gray-900">Derecho Civil</h3>
+                        <p class="mt-2 text-gray-600 text-sm">Contratos, propiedades, responsabilidades civiles y juicios hipotecarios.</p>
+                    </div>
+
+                    <!-- Tarjeta 2: Derecho Familiar -->
+                    <div class="p-6 bg-bg-light rounded-xl shadow-md border-t-4 border-primary-blue transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-3xl text-primary-blue mb-3">👨‍👩‍👧‍👦</div>
+                        <h3 class="text-xl font-bold text-gray-900">Derecho Familiar</h3>
+                        <p class="mt-2 text-gray-600 text-sm">Divorcios (necesarios o voluntarios), custodias y pensiones alimenticias.</p>
+                    </div>
+
+                    <!-- Tarjeta 3: Derecho Penal -->
+                    <div class="p-6 bg-bg-light rounded-xl shadow-md border-t-4 border-primary-blue transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-3xl text-primary-blue mb-3">🛡️</div>
+                        <h3 class="text-xl font-bold text-gray-900">Derecho Penal</h3>
+                        <p class="mt-2 text-gray-600 text-sm">Defensa legal y representación en todas las etapas del proceso penal.</p>
+                    </div>
+
+                    <!-- Tarjeta 4: Derecho Laboral -->
+                    <div class="p-6 bg-bg-light rounded-xl shadow-md border-t-4 border-primary-blue transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-3xl text-primary-blue mb-3">💼</div>
+                        <h3 class="text-xl font-bold text-gray-900">Derecho Laboral</h3>
+                        <p class="mt-2 text-gray-600 text-sm">Conflictos patronales, despidos injustificados, y cumplimiento de prestaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 3. Sección de Trayectoria y Credibilidad -->
+    <section id="trayectoria" class="bg-white py-16 sm:py-24 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-secondary-gold font-semibold uppercase tracking-wider text-sm">Confianza y Experiencia</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Garantía de Compromiso y Ética Profesional</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Columna 1: Enfoque -->
+                <div class="bg-bg-light p-8 rounded-xl shadow-md border border-gray-200">
+                    <h3 class="text-5xl font-extrabold text-primary-blue mb-2">🎯</h3>
+                    <p class="text-xl font-semibold text-gray-900 mb-4">Especialización Total</p>
+                    <p class="text-gray-600">Enfoque centrado en Civil, Familiar, Penal y Laboral para ofrecer la máxima calidad en tu caso.</p>
+                </div>
+
+                <!-- Columna 2: Profesionalismo -->
+                <div class="bg-bg-light p-8 rounded-xl shadow-md border border-gray-200">
+                    <h3 class="text-5xl font-extrabold text-primary-blue mb-2">🤝</h3>
+                    <p class="text-xl font-semibold text-gray-900 mb-4">Trato Personalizado</p>
+                    <p class="text-gray-600">Cada cliente recibe una atención directa y dedicada por parte del Lic. Yahir García Acevedo.</p>
+                </div>
+
+                <!-- Columna 3: Testimonio (Placeholder) -->
+                <div class="bg-primary-blue text-white p-8 rounded-xl shadow-xl transform hover:scale-[1.03] transition duration-300">
+                    <p class="italic text-lg mb-4">"El despacho GARAC JURÍDICO manejó mi asunto laboral con gran profesionalismo y logramos la resolución esperada."</p>
+                    <p class="font-bold">- Cliente de GARAC JURÍDICO</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sección de Contacto (con Formulario) -->
+    <section id="contacto" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:gap-12 bg-white p-8 md:p-12 rounded-2xl shadow-custom border border-gray-100">
+
+                <!-- Lado Izquierdo: Información de Contacto -->
+                <div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <span class="text-primary-blue font-semibold uppercase tracking-wider text-sm">Hablemos de tu Caso</span>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Agenda tu Primera Consulta</h2>
+                    <p class="mt-4 text-gray-600">
+                        Contáctanos hoy mismo para recibir una asesoría confidencial y planificar la mejor estrategia para tu situación legal.
+                    </p>
+
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-start">
+                            <span class="text-primary-blue text-2xl mr-3">📞</span>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Teléfono</h4>
+                                <p class="text-gray-600">81-46-23-59-71</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-primary-blue text-2xl mr-3">📧</span>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Email</h4>
+                                <p class="text-gray-600">lic.acevedomx@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-primary-blue text-2xl mr-3">📍</span>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Nombre del Despacho</h4>
+                                <p class="text-gray-600">GARAC JURÍDICO</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lado Derecho: Formulario de Contacto -->
+                <div class="lg:w-1/2">
+                    <!-- ATENCIÓN: El atributo action está configurado para enviar a tu email usando Formspree. -->
+                    <form id="contactForm" 
+                          action="https://formspree.io/f/lic.acevedomx@gmail.com" 
+                          method="POST" 
+                          class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required
+                                class="mt-1 block w-full border border-gray-300 rounded-lg p-3 shadow-sm focus:ring-primary-blue focus:border-primary-blue"
+                                placeholder="Tu Nombre">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="_replyto" required
+                                class="mt-1 block w-full border border-gray-300 rounded-lg p-3 shadow-sm focus:ring-primary-blue focus:border-primary-blue"
+                                placeholder="tu.correo@ejemplo.com">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700">Teléfono</label>
+                            <input type="tel" id="phone" name="phone"
+                                class="mt-1 block w-full border border-gray-300 rounded-lg p-3 shadow-sm focus:ring-primary-blue focus:border-primary-blue"
+                                placeholder="Opcional">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Detalles de tu Caso</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="mt-1 block w-full border border-gray-300 rounded-lg p-3 shadow-sm focus:ring-primary-blue focus:border-primary-blue"
+                                placeholder="Describe brevemente tu situación (Civil, Familiar, Penal o Laboral)..."></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full px-4 py-3 bg-secondary-gold text-white font-bold rounded-xl shadow-lg hover:bg-yellow-700 transition duration-300 text-lg">
+                            Enviar Solicitud de Consulta
+                        </button>
+                    </form>
+                    <div id="formMessage" class="mt-4 text-center text-sm font-medium hidden p-3 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm">&copy; 2024 GARAC JURÍDICO | Lic. Yahir García Acevedo. Todos los derechos reservados.</p>
+            <p class="mt-2 text-xs text-gray-400">Despacho especializado en Derecho Civil, Familiar, Penal y Laboral.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para el manejo de la respuesta del formulario con Formspree -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const form = e.target;
+            const formMessage = document.getElementById('formMessage');
+            const submitButton = form.querySelector('button[type="submit"]');
+
+            // Limpiar mensaje anterior y deshabilitar botón mientras se envía
+            formMessage.classList.add('hidden');
+            formMessage.classList.remove('bg-green-100', 'text-green-800', 'bg-red-100', 'text-red-800');
+            submitButton.textContent = 'Enviando...';
+            submitButton.disabled = true;
+
+            try {
+                // Envía el formulario a Formspree usando fetch
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: new FormData(form),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    // Éxito: Mostrar mensaje de éxito
+                    formMessage.classList.remove('hidden');
+                    formMessage.classList.add('bg-green-100', 'text-green-800');
+                    formMessage.textContent = '¡Gracias! Tu solicitud ha sido enviada con éxito. Revisa tu correo lic.acevedomx@gmail.com.';
+                    form.reset();
+                } else {
+                    // Fallo: Leer la respuesta de Formspree si está disponible
+                    const data = await response.json();
+                    let message = data.error ? data.error : 'Ocurrió un error al enviar el formulario. Por favor, inténtalo de nuevo.';
+                    
+                    formMessage.classList.remove('hidden');
+                    formMessage.classList.add('bg-red-100', 'text-red-800');
+                    formMessage.textContent = message;
+                }
+            } catch (error) {
+                // Fallo de red
+                formMessage.classList.remove('hidden');
+                formMessage.classList.add('bg-red-100', 'text-red-800');
+                formMessage.textContent = 'Error de conexión. Asegúrate de estar conectado a Internet.';
+            } finally {
+                // Habilitar botón y restablecer texto después de la operación
+                submitButton.textContent = 'Enviar Solicitud de Consulta';
+                submitButton.disabled = false;
+                
+                // Ocultar mensaje después de 7 segundos
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                    formMessage.classList.remove('bg-green-100', 'text-green-800', 'bg-red-100', 'text-red-800');
+                }, 7000);
+            }
+        });
+
+        // Simular un scroll suave al hacer clic en enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
